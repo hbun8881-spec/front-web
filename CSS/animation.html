@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        height: 150px;
+        width: 150px;
+        background-color: blueviolet;
+        animation: boxAnimate 0.5 ease-in-out infinite ;
+    }
+    @keyframes boxAnimate{
+        0%{
+            background-color: black;
+        }25%{
+            background-color: yellow;
+        }50%{
+            background-color: pink;
+        }75%{
+            background-color: brown;
+        }100%{
+            background-color: red;
+        }
+    }
+</style>
+<body>
+    <div class="box"></div>
+</body>
+</html>
